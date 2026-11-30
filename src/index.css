@@ -1,10 +1,11 @@
 @import 'tailwindcss';
 
 @theme {
-  --color-cream: #f6f1ea;
-  --color-ivory: #fbf8f3;
-  --color-sand: #ede4d8;
-  --color-line: #e3d8ca;
+  --color-cream: #f8f0e9;
+  --color-ivory: #fcf7f2;
+  --color-sand: #f2e4d9;
+  --color-line: #e9d7c9;
+  --color-peach: #f6e7dd;
   --color-terra: #a05e2a;
   --color-terra-dark: #8a4b22;
   --color-terra-deep: #6e3a19;

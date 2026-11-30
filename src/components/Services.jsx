@@ -1,22 +1,20 @@
 import { whatsappLink } from '../config'
-import { IconChart, IconGroup, IconLeaf, IconPerson } from './Icons'
+import { IconChart, IconCouch, IconGroup, IconLeaf } from './Icons'
 
 const services = [
   {
-    icon: IconLeaf,
-    badge: 'Processo individual',
-    title: 'Processo de Desenvolvimento Pessoal',
-    text: 'Um processo estruturado para você se conhecer em profundidade e fazer escolhas mais conscientes.',
-    cta: 'Quero começar meu processo',
-    message: 'Olá, Alini! Tenho interesse no Processo de Desenvolvimento Pessoal e gostaria de saber como funciona.',
-    featured: true,
+    icon: IconCouch,
+    title: 'Psicanálise Clínica',
+    text: 'Um espaço de escuta profunda para compreender suas experiências, ressignificar padrões e ampliar sua consciência.',
+    cta: 'Conhecer a Psicanálise',
+    message: 'Olá, Alini! Gostaria de saber mais sobre a Psicanálise Clínica.',
   },
   {
-    icon: IconPerson,
-    title: 'Sessões individuais',
-    text: 'Um espaço de escuta e reflexão para quem deseja olhar com mais cuidado para o que está vivendo.',
-    cta: 'Agendar uma sessão',
-    message: 'Olá, Alini! Gostaria de agendar uma sessão individual.',
+    icon: IconLeaf,
+    title: 'Processo de Desenvolvimento Pessoal',
+    text: 'Um processo estruturado para você se conhecer em profundidade e fazer escolhas mais conscientes.',
+    cta: 'Iniciar meu processo',
+    message: 'Olá, Alini! Quero iniciar meu Processo de Desenvolvimento Pessoal.',
   },
   {
     icon: IconChart,
@@ -27,7 +25,7 @@ const services = [
   },
   {
     icon: IconGroup,
-    title: 'Palestras e encontros',
+    title: 'Palestras e Encontros',
     text: 'Conversas e experiências para desenvolver pessoas, fortalecer relações e promover uma vida mais consciente.',
     cta: 'Falar sobre palestras',
     message: 'Olá, Alini! Gostaria de conversar sobre palestras e encontros.',
@@ -36,7 +34,7 @@ const services = [
 
 export default function Services() {
   return (
-    <section id="servicos" className="border-t border-line/70 bg-ivory py-20 sm:py-24">
+    <section id="servicos" className="bg-cream py-20 sm:py-24">
       <div className="mx-auto max-w-[1240px] px-5 sm:px-8">
         <header className="reveal mx-auto max-w-3xl text-center">
           <p className="eyebrow">Serviços</p>
@@ -54,27 +52,18 @@ export default function Services() {
             return (
               <li
                 key={s.title}
-                className={`reveal group flex flex-col items-center rounded-2xl border px-6 pb-7 pt-9 text-center transition-all duration-500 hover:-translate-y-1 hover:shadow-[0_24px_40px_-30px_rgba(74,52,36,0.55)] ${
-                  s.featured ? 'border-olive/35 bg-olive-soft' : 'border-line bg-cream/60 hover:border-terra/30'
-                }`}
+                className="reveal flex flex-col items-center rounded-2xl border border-line/80 bg-peach/70 px-6 pb-7 pt-9 text-center transition-all duration-500 hover:-translate-y-1 hover:border-terra/30 hover:bg-peach hover:shadow-[0_24px_40px_-30px_rgba(74,52,36,0.55)]"
                 style={{ '--delay': `${i * 90}ms` }}
               >
-                <Icon className={`h-9 w-9 ${s.featured ? 'text-olive' : 'text-terra'}`} strokeWidth={1.3} />
-                {s.badge && (
-                  <span className="mt-5 rounded-full bg-olive px-3 py-1 text-[0.58rem] font-bold uppercase tracking-[0.18em] text-ivory">
-                    {s.badge}
-                  </span>
-                )}
-                <h3 className={`font-serif text-balance text-[1.6rem] leading-[1.1] text-ink ${s.badge ? 'mt-4' : 'mt-6'}`}>
-                  {s.title}
-                </h3>
+                <Icon className="h-10 w-10 text-terra" strokeWidth={1.3} />
+                <h3 className="mt-5 font-serif text-balance text-[1.6rem] leading-[1.1] text-ink">{s.title}</h3>
                 <p className="mt-4 text-[0.86rem] leading-relaxed text-muted">{s.text}</p>
                 <div className="min-h-7 flex-1" aria-hidden="true" />
                 <a
                   href={whatsappLink(s.message)}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className={s.featured ? 'btn-primary !px-5 !py-3 !text-[0.66rem]' : 'btn-outline !text-[0.66rem]'}
+                  className="btn-outline !text-[0.66rem]"
                 >
                   {s.cta}
                 </a>

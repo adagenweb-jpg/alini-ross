@@ -19,6 +19,32 @@ export const NAV_ITEMS = [
   { id: 'inicio', label: 'Início' },
   { id: 'sobre', label: 'Sobre' },
   { id: 'servicos', label: 'Serviços' },
-  { id: 'atendimentos', label: 'Atendimentos' },
+  { id: 'depoimentos', label: 'Depoimentos' },
   { id: 'contato', label: 'Contato' },
+]
+
+// Opções do formulário de contato
+export const SERVICE_OPTIONS = [
+  'Psicanálise Clínica',
+  'Processo de Desenvolvimento Pessoal',
+  'Análise DISC',
+  'Palestras e encontros',
+  'Ainda não sei, quero conversar',
+]
+
+// Depoimentos — textos do layout aprovado.
+// Use apenas depoimentos reais, com autorização de quem escreveu.
+export const TESTIMONIALS = [
+  {
+    text: 'O processo me ajudou a me reconhecer, entender meus padrões e fazer escolhas com mais segurança.',
+    author: 'M. S.',
+  },
+  {
+    text: 'Aprendi a me olhar com mais acolhimento e a me responsabilizar pela minha história. Hoje me sinto mais leve e consciente.',
+    author: 'C. R.',
+  },
+  {
+    text: 'A análise do meu perfil DISC trouxe muita clareza sobre meu comportamento e melhorou meus relacionamentos.',
+    author: 'F. L.',
+  },
 ]

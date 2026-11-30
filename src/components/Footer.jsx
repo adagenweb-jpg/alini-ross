@@ -46,9 +46,9 @@ export default function Footer({ onOpenPrivacy }) {
               ))}
             </ul>
             <p className="hidden border-l border-line pl-6 font-accent text-[0.98rem] italic leading-snug text-muted sm:block">
-              Mais consciência para
+              Permita que
               <br />
-              uma vida mais sua.
+              sua vida floresça.
             </p>
           </div>
         </div>

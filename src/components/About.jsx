@@ -1,94 +1,71 @@
-import { Branch } from './Logo'
-import { useId, useState } from 'react'
+import { INSTAGRAM_URL } from '../config'
+import { IconArrow } from './Icons'
+import { BranchLine } from './Logo'
 
 export default function About() {
-  const [expanded, setExpanded] = useState(false)
-  const moreId = useId()
-
   return (
-    <section id="sobre" className="relative overflow-hidden bg-sand">
-      <div className="grid lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
-        {/* Foto com frase, como no modelo: tom quente à esquerda e fusão com o fundo à direita */}
-        <div className="relative aspect-[4/5] overflow-hidden sm:aspect-[4/3] lg:aspect-auto lg:min-h-[660px]">
+    <section id="sobre" className="relative overflow-hidden bg-ivory py-16 lg:py-20">
+      <BranchLine className="pointer-events-none absolute -bottom-10 -right-10 hidden h-64 w-auto text-terra/35 xl:block 2xl:right-[4%]" />
+
+      <div className="mx-auto grid max-w-[1240px] items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_auto_minmax(0,1.05fr)] lg:gap-12 lg:pr-8">
+        {/* Foto em cartão, encostada na borda esquerda */}
+        <div className="reveal relative mr-5 aspect-[4/3] overflow-hidden rounded-r-[28px] sm:mr-8 lg:mr-0 lg:aspect-[5/4] lg:-ml-[max(0px,calc((100vw-1240px)/2))]">
           <picture>
-            <source type="image/webp" srcSet="/img/alini-retrato-640.webp 640w, /img/alini-retrato-1026.webp 1026w" sizes="(min-width: 1024px) 50vw, 100vw" />
+            <source
+              type="image/webp"
+              srcSet="/img/alini-sobre2-800.webp 800w, /img/alini-sobre2-1536.webp 1536w"
+              sizes="(min-width: 1024px) 45vw, 100vw"
+            />
             <img
-              src="/img/alini-retrato-1026.webp"
-              alt="Alini Ross de blazer off-white, sorrindo, com a mão no queixo, em seu consultório"
-              width="1026"
-              height="1533"
+              src="/img/alini-sobre2-1536.webp"
+              alt="Alini Ross de blazer off-white, com a mão no queixo, sorrindo levemente"
+              width="1536"
+              height="1024"
               loading="lazy"
               decoding="async"
-              className="absolute inset-0 h-full w-full object-cover object-[55%_22%] lg:object-[62%_28%]"
+              className="absolute inset-0 h-full w-full object-cover object-[34%_25%]"
             />
           </picture>
-          <div aria-hidden="true" className="absolute inset-0 bg-gradient-to-t from-[#3a2c22]/85 via-[#3a2c22]/20 to-transparent lg:bg-gradient-to-r lg:from-[#3a2c22]/75 lg:via-[#3a2c22]/25 lg:to-transparent" />
-          <div aria-hidden="true" className="absolute inset-y-0 right-0 hidden w-28 bg-gradient-to-l from-sand to-transparent lg:block" />
-
-          <blockquote className="reveal absolute bottom-8 left-6 right-6 sm:left-10 lg:bottom-auto lg:right-auto lg:top-1/2 lg:max-w-[12rem] lg:-translate-y-1/2 lg:left-[max(2rem,calc((100vw-1240px)/2+1.5rem))]">
-            <p className="max-w-[17rem] font-accent text-[1.2rem] italic leading-[1.55] text-ivory/90">
-              Desenvolver-se é escolher, todos os dias, uma vida mais alinhada com o que realmente importa.
-            </p>
-            <span aria-hidden="true" className="mt-6 block h-px w-10 bg-ivory/50" />
-          </blockquote>
         </div>
 
+        {/* Linha vertical */}
+        <span aria-hidden="true" className="hidden h-48 w-px self-center bg-terra/50 lg:block" />
+
         {/* Texto */}
-        <div className="relative flex items-center px-5 py-16 sm:px-12 lg:py-24 lg:pl-14 xl:pl-20">
-          <Branch className="pointer-events-none absolute -right-4 top-4 h-56 w-auto rotate-[10deg] text-terra/[0.12] sm:h-72" />
-          <div className="relative max-w-[34rem]">
-            <p className="eyebrow reveal">Sobre</p>
-            <h2 className="reveal mt-4 font-serif text-balance text-[2.6rem] leading-[1.02] text-ink sm:text-[3.3rem]" style={{ '--delay': '80ms' }}>
-              Prazer,
-              <br />
-              eu sou a Alini.
-            </h2>
-            <div className="reveal mt-7 h-px w-12 bg-terra/50" style={{ '--delay': '140ms' }} />
+        <div className="relative px-5 sm:px-8 lg:px-0">
+          <p className="eyebrow reveal">Sobre</p>
+          <h2
+            className="reveal mt-4 font-serif text-[2.5rem] leading-[1.05] text-ink sm:text-[3rem]"
+            style={{ '--delay': '80ms' }}
+          >
+            Prazer, eu sou a Alini.
+          </h2>
 
-            <div className="reveal mt-7 space-y-4 text-[0.95rem] leading-[1.75] text-ink/80" style={{ '--delay': '200ms' }}>
-              <p>
-                Acredito no autoconhecimento como ponto de partida para uma vida mais livre, consciente e alinhada.
-              </p>
-              <p>
-                Meu trabalho é acompanhar pessoas em processos de desenvolvimento pessoal, unindo uma visão humana e
-                prática para que cada um possa se posicionar com mais clareza e construir escolhas mais alinhadas com
-                quem é.
-              </p>
-            </div>
-
-            <div
-              id={moreId}
-              className={`grid transition-all duration-700 ease-out ${expanded ? 'mt-4 grid-rows-[1fr] opacity-100' : 'grid-rows-[0fr] opacity-0'}`}
-              aria-hidden={!expanded}
-            >
-              <div className="space-y-4 overflow-hidden text-[0.95rem] leading-[1.75] text-ink/80">
-                <p>
-                  Ao longo da minha trajetória, estudei comportamento humano e ferramentas de análise de perfil, como o
-                  DISC, e venho aplicando esse conhecimento em atendimentos individuais, grupos e encontros.
-                </p>
-                <p>
-                  Acompanho pessoas que sentem que algo precisa mudar, mas ainda não sabem exatamente o quê. Juntos,
-                  olhamos para a sua história, seus padrões e suas escolhas — com cuidado, sem julgamentos e no seu
-                  tempo.
-                </p>
-                <p>
-                  Meu propósito é ajudar você a se compreender com mais profundidade e a viver de forma mais coerente
-                  com aquilo que faz sentido para você.
-                </p>
-              </div>
-            </div>
-
-            <button
-              type="button"
-              onClick={() => setExpanded((v) => !v)}
-              aria-expanded={expanded}
-              aria-controls={moreId}
-              className="btn-primary reveal mt-9"
-              style={{ '--delay': '260ms' }}
-            >
-              {expanded ? 'Mostrar menos' : 'Conheça mais sobre mim'}
-            </button>
+          <div
+            className="reveal mt-6 max-w-[33rem] space-y-4 text-[0.95rem] leading-[1.75] text-ink/80"
+            style={{ '--delay': '160ms' }}
+          >
+            <p>
+              Sou Psicanalista Clínica, Coach e Analista de Perfil Comportamental DISC. Acredito no autoconhecimento
+              como ponto de partida para uma vida mais livre e alinhada com quem você é.
+            </p>
+            <p>
+              Acompanho pessoas em processos de desenvolvimento pessoal e identidade, olhando para crenças, padrões
+              que se repetem e a forma como você tem se posicionado na vida e nas relações, pra que possa fazer
+              escolhas mais conscientes e coerentes com o que sente e deseja.
+            </p>
           </div>
+
+          <a
+            href={INSTAGRAM_URL}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-primary group reveal mt-8"
+            style={{ '--delay': '240ms' }}
+          >
+            Conheça mais sobre mim
+            <IconArrow className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+          </a>
         </div>
       </div>
     </section>

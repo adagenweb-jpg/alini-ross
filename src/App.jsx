@@ -1,18 +1,19 @@
 import { useEffect, useState } from 'react'
 import About from './components/About'
-import Attendance from './components/Attendance'
 import FinalCta from './components/FinalCta'
 import Footer from './components/Footer'
 import Header from './components/Header'
 import Hero from './components/Hero'
 import { IconWhatsApp } from './components/Icons'
 import PrivacyModal from './components/PrivacyModal'
+import Recognize from './components/Recognize'
 import Services from './components/Services'
+import Testimonials from './components/Testimonials'
 import { whatsappLink } from './config'
 import { useActiveSection, useReveal } from './hooks/useReveal'
 
 // Ordem das seções na página (usada para destacar o item ativo do menu)
-const SECTION_ORDER = ['inicio', 'servicos', 'sobre', 'atendimentos', 'contato']
+const SECTION_ORDER = ['inicio', 'servicos', 'sobre', 'depoimentos', 'contato']
 
 function WhatsAppFloat() {
   const [visible, setVisible] = useState(false)
@@ -54,9 +55,10 @@ export default function App() {
       <Header active={active} />
       <main id="conteudo">
         <Hero />
+        <Recognize />
         <Services />
         <About />
-        <Attendance />
+        <Testimonials />
         <FinalCta />
       </main>
       <Footer onOpenPrivacy={() => setPrivacyOpen(true)} />

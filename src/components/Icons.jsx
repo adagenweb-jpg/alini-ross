@@ -122,3 +122,37 @@ export const IconClose = (p) => (
     <path d="M6 6l12 12M18 6 6 18" />
   </svg>
 )
+
+export const IconCouch = (p) => (
+  <svg viewBox="0 0 32 32" {...base} {...p}>
+    <path d="M7 15v-3.5A3.5 3.5 0 0 1 10.5 8h11a3.5 3.5 0 0 1 3.5 3.5V15" />
+    <path d="M4.5 15.5a2.5 2.5 0 0 1 5 0V18h13v-2.5a2.5 2.5 0 0 1 5 0V23a1.5 1.5 0 0 1-1.5 1.5H6A1.5 1.5 0 0 1 4.5 23v-7.5Z" />
+    <path d="M7 24.5V27M25 24.5V27" />
+  </svg>
+)
+
+export const IconChat = (p) => (
+  <svg viewBox="0 0 24 24" {...base} strokeWidth={1.5} {...p}>
+    <path d="M5 5h14a1.5 1.5 0 0 1 1.5 1.5v9A1.5 1.5 0 0 1 19 17h-8l-4.5 3.5V17H5a1.5 1.5 0 0 1-1.5-1.5v-9A1.5 1.5 0 0 1 5 5Z" />
+    <path d="M8 10h8M8 13h5" />
+  </svg>
+)
+
+export const IconMail = (p) => (
+  <svg viewBox="0 0 24 24" {...base} strokeWidth={1.5} {...p}>
+    <rect x="3.5" y="5.5" width="17" height="13" rx="1.5" />
+    <path d="m4 7 8 6 8-6" />
+  </svg>
+)
+
+export const IconChevron = ({ dir = 'right', ...p }) => (
+  <svg viewBox="0 0 24 24" {...base} strokeWidth={1.6} {...p}>
+    <path d={dir === 'left' ? 'M14.5 6 8.5 12l6 6' : 'M9.5 6l6 6-6 6'} />
+  </svg>
+)
+
+export const IconQuote = (p) => (
+  <svg viewBox="0 0 32 24" fill="currentColor" aria-hidden="true" {...p}>
+    <path d="M0 24V14C0 6.6 3.6 1.9 10.6 0l1.6 3.1C8.4 4.7 6.6 7.4 6.4 11H12v13H0Zm18 0V14c0-7.4 3.6-12.1 10.6-14l1.6 3.1c-3.8 1.6-5.6 4.3-5.8 7.9H30v13H18Z" />
+  </svg>
+)
