@@ -1,7 +1,6 @@
 import { useState } from 'react'
 import { SERVICE_OPTIONS, whatsappLink } from '../config'
 import { IconArrow, IconChat, IconMail, IconPerson, IconWhatsApp } from './Icons'
-import { BranchLine } from './Logo'
 
 const fieldBase =
   'w-full rounded-lg border border-line bg-ivory/70 py-3 pl-10 pr-3 text-[0.88rem] text-ink placeholder:text-muted/80 transition-colors focus:border-terra focus:bg-white focus:outline-none'
@@ -42,9 +41,11 @@ export default function FinalCta() {
 
   return (
     <section id="contato" className="relative isolate overflow-hidden bg-olive py-20 text-ivory sm:py-24">
-      <BranchLine
-        strokeWidth={1.1}
-        className="pointer-events-none absolute -bottom-4 -left-6 -z-10 h-[300px] w-auto text-ivory/35 sm:h-[340px] lg:left-[max(0px,calc((100vw-1240px)/2-4rem))]"
+      <img
+        src="/img/ramo-botanico.png"
+        alt=""
+        aria-hidden="true"
+        className="pointer-events-none absolute -bottom-4 -left-6 -z-10 h-[300px] w-auto opacity-[0.35] sm:h-[340px] lg:left-[max(0px,calc((100vw-1240px)/2-4rem))]"
       />
 
       <div className="mx-auto grid max-w-[1240px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_minmax(0,34rem)] lg:gap-16">
