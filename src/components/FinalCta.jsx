@@ -45,7 +45,7 @@ export default function FinalCta() {
         src="/img/ramo-botanico.png"
         alt=""
         aria-hidden="true"
-        className="pointer-events-none absolute -bottom-4 -left-6 -z-10 h-[300px] w-auto opacity-[0.35] sm:h-[340px] lg:left-[max(0px,calc((100vw-1240px)/2-4rem))]"
+        className="pointer-events-none absolute -bottom-4 -left-6 -z-10 h-[300px] w-auto opacity-[0.35] sm:h-[340px] lg:left-auto lg:right-[calc(min(100%,50%_+_620px)_-_8rem)] lg:h-[clamp(160px,calc(50vw_-_500px),340px)]"
       />
 
       <div className="mx-auto grid max-w-[1240px] items-center gap-12 px-5 sm:px-8 lg:grid-cols-[1fr_minmax(0,34rem)] lg:gap-16">
