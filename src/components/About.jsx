@@ -1,11 +1,17 @@
 import { INSTAGRAM_URL } from '../config'
 import { IconArrow } from './Icons'
-import { BranchLine } from './Logo'
 
 export default function About() {
   return (
     <section id="sobre" className="relative overflow-hidden bg-ivory py-16 lg:py-20">
-      <BranchLine className="pointer-events-none absolute -bottom-10 -right-10 hidden h-64 w-auto text-terra/35 xl:block 2xl:right-[4%]" />
+      <img
+        src="/img/ramo-botanico-sobre.png"
+        alt=""
+        width="1536"
+        height="1024"
+        loading="lazy"
+        className="pointer-events-none absolute -bottom-2 -right-14 hidden h-56 w-auto xl:block 2xl:right-0"
+      />
 
       <div className="mx-auto grid max-w-[1240px] items-center gap-10 lg:grid-cols-[minmax(0,0.95fr)_auto_minmax(0,1.05fr)] lg:gap-12 lg:pr-8">
         {/* Foto em cartão, encostada na borda esquerda */}
